@@ -1,0 +1,18 @@
+{
+  "name": "openclaw-node-free-starter",
+  "version": "1.0.0",
+  "description": "Node.js starter for Render + Clever Cloud MySQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.2"
+  }
+}
